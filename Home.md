@@ -13,3 +13,17 @@ Welcome to the mongrail wiki!
 
 # Data file format
 
+The mongrail program requires four input files:
+
+1. *phasedA* file - a Variant Call Format (VCF) file containing the phased data for population A.
+
+2. *phasedB* file - a Variant Call Format (VCF) file containing the phased data for population B.
+
+3. *hybrid* file - a Variant Call Format (VCF) file containing the multi-locus genotype data for hybrids.
+
+# Command line options
+
+# Recommendations for running Mongrail
+
+## Interpreting the output file
+
