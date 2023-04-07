@@ -3,17 +3,24 @@ Welcome to the mongrail wiki!
 
 # Installation
 
-## Mac OS X or Unix
+## Linux
+
+Download the tar.gz file and unzip the archive. A folder will be created in your current directory containing the program executable files run_mongrail.sh.
 
 ## Compiling the program
+
+
+	`tar -xvzf mongrail-*.tar.gz`
+	`cd mongrail-*`
+	`./make`
 
 # Running the program
 
 ## Getting Mongrail up and running on Mac OS X or Unix
 
-# Data file format
+# Input files
 
-The mongrail program requires four input files:
+The mongrail program requires three input files:
 
 1. *phasedA* file - a Variant Call Format (VCF) file containing the phased data for population A.
 
@@ -21,19 +28,30 @@ The mongrail program requires four input files:
 
 3. *hybrid* file - a Variant Call Format (VCF) file containing the multi-locus genotype data for hybrids.
 
-4. *chrom* file - a text file containing the name of the chromosomes along with the marker positions (in units of base pairs). Currently the program can handle a maximum of 10 markers per chromosome.
+Currently the program can handle a maximum of 10 markers per chromosome. If the VCF file contains more than 10 markers per chromosome, the program will choose the first 10 markers.
 
-## *chrom* file format
+# Required options and arguments
 
-Each line of the input file should have the following format
+The mongrail program requires the following three options and arguments:
 
-`chrom_id:position`
-
-where `chrom_id` is the name of the chromosome, `position` is the position of the marker (in bp).
+| Option | Value    | Description                    |
+|--------|----------|--------------------------------|
+| \-A    | filename | Population A VCF file (phased) |
+| \-B    | filename | Population B VCF file (phased) |
+| \-i    | filename | Hybrids VCF file               |
 
 # Command line options
 
-# Recommendations for running Mongrail
+The mongrail program needs you to specify the recombination rate (in cM/Mb) to be considered for each chromosomes. If the recombination rate is same for all chromosomes, use option `-r` followed by the value. If you want to use different rates for different chromosomes, use option `-R` followed by the filename that contains the chromosome name and corresponding recombination rates. For example, each line of the input file should have the following format
 
-## Interpreting the output file
+`chromID rec_rate`
 
+where `chromID` is the name of the chromosome and `rec_rate` is the corresponding recombination rate (in cM/Mb).
+
+# Interpreting the output files
+
+*output.txt* is a text file that contains the estimated posterior probabilities that each individual (input from the *hybrid* file) belongs to each of the six different genealogical classes. The classes are ordered as follows: a, b, c, d, e, f.
+
+*post_prob.txt* is a text file that gives a detailed description of the estimated posterior probabilities for each individual under every chromosome. 
+
+*output.txt* file is nothing but a summary of *post_prob.txt*. It contains the final posterior probabilities calculated over all chromosomes.
