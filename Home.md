@@ -4,15 +4,16 @@ Welcome to the mongrail wiki!
 
 ## Linux
 
-Download the tar.gz file and unzip the archive. A folder will be created in your current directory containing the program executable files run_mongrail.sh, mongrail, gendiplo, example data files (in subfolder examples) and this manual (in subfolder docs).
+Download the tar.gz file and unzip the archive. A folder will be created in your current directory containing the program executable files `run_mongrail.sh`, `mongrail`, `gendiplo`, example data files (in subfolder examples) and this manual (in subfolder docs).
 
 ## Compiling the program
 
 You do not need to compile the program if you were able to follow the steps above. The source code of the program is found in the source tarball distribution file named mongrail-*.tar.gz where * indicate the version numbers. The pkg-config and glib-2.0 libraries must be installed prior to compiling.
-
-	`tar -xvzf mongrail-*.tar.gz`
-	`cd mongrail-*`
-	`./make all`
+```
+tar -xvzf mongrail-*.tar.gz
+cd mongrail-*
+./make all
+```
 
 This will create the executable files mongrail and gendiplo in the current directory. 
 
@@ -22,7 +23,9 @@ This will create the executable files mongrail and gendiplo in the current direc
 
 The subfolder owl\_big (inside subfolder examples) contains an owl dataset (15 scaffolds with 10 markers each) whereas subfolder owl\_small contains a subset of the bigger owl dataset (2 scaffolds with 10 markers each). To run the bigger owl dataset type:
 
-`./run_mongrail.sh -A examples/owl_big/BO_phased_L150.vcf.gz -B examples/owl_big/SO_phased_L150.vcf.gz -i examples/owl_big/hybrids_phased_L150.vcf.gz -r 1.5`
+```
+./run_mongrail.sh -A examples/owl_big/BO_phased_L150.vcf.gz -B examples/owl_big/SO_phased_L150.vcf.gz -i examples/owl_big/hybrids_phased_L150.vcf.gz -r 1.5
+```
 
 # Input files
 
