@@ -22,7 +22,7 @@ This will create the executable files mongrail and gendiplo in the current direc
 
 The subfolder owl\_big (inside subfolder examples) contains an owl dataset (15 scaffolds with 10 markers each) whereas subfolder owl\_small contains a subset of the bigger owl dataset (2 scaffolds with 10 markers each). To run the bigger owl dataset type:
 
-`./run_mongrail.sh -A examples/BO_phased_L150.vcf.gz -B examples/SO_phased_L150.vcf.gz -i examples/hybrids_phased_L150.vcf.gz -r 1.5`
+`./run_mongrail.sh -A examples/owl_big/BO_phased_L150.vcf.gz -B examples/owl_big/SO_phased_L150.vcf.gz -i examples/owl_big/hybrids_phased_L150.vcf.gz -r 1.5`
 
 # Input files
 
