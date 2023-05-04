@@ -8,11 +8,11 @@ Download the tar.gz file and unzip the archive. A folder will be created in your
 
 ## Compiling the program
 
-You do not need to compile the program if you were able to follow the steps above. The source code of the program is found in the source tarball distribution file named mongrail-*.tar.gz where * indicate the version numbers. The pkg-config and glib-2.0 libraries must be installed prior to compiling. The program requires bcftools to be installed.
+You do not need to compile the program if you were able to follow the steps above. The source code of the program is found in the [current release](https://github.com/mongrail/mongrail/archive/refs/tags/v1.0.1.tar.gz). The pkg-config and glib-2.0 libraries must be installed prior to compiling. The program requires bcftools to be installed.
 
 ```
-tar -xvzf mongrail-*.tar.gz
-cd mongrail-*
+tar -xvzf *.tar.gz
+cd mongrail*
 make all
 ```
 
