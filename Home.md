@@ -13,7 +13,7 @@ You do not need to compile the program if you were able to follow the steps abov
 ```
 tar -xvzf mongrail-*.tar.gz
 cd mongrail-*
-./make all
+make all
 ```
 
 This will create the executable files `mongrail` and `gendiplo` in the current directory. 
@@ -22,7 +22,7 @@ This will create the executable files `mongrail` and `gendiplo` in the current d
 
 ## Getting Mongrail up and running on Mac OS X or Unix
 
-The subfolder owl\_big (inside subfolder examples) contains an owl dataset (15 scaffolds with 10 markers each) whereas subfolder owl\_small contains a subset of the bigger owl dataset (2 scaffolds with 10 markers each). To run the bigger owl dataset type:
+The subfolder owl\_big (inside subfolder examples) contains an owl dataset (15 scaffolds with 10 markers each) whereas subfolder owl\_small contains a subset of the bigger owl dataset (2 scaffolds with 10 markers each). To run the smaller owl dataset type:
 
 ```
 ./run_mongrail.sh -A examples/small_owl/BO_phased_small.vcf.gz -B examples/small_owl/SO_phased_small.vcf.gz -i examples/small_owl/hybrids_small.vcf.gz -r 1.5
@@ -38,7 +38,7 @@ The mongrail program requires three input files:
 
 3. *hybrid* file - a Variant Call Format (VCF) file containing the multi-locus genotype data for hybrids.
 
-Currently the program can handle a maximum of 10 markers per chromosome. If the VCF file contains more than 10 markers per chromosome, the program will choose the first 10 markers.
+Currently the program can handle a maximum of 10 markers per chromosome. If the VCF file contains more than 10 markers per chromosome, the program will choose the first 10 markers. 
 
 # Required options and arguments
 
