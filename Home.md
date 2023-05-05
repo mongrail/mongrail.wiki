@@ -4,11 +4,11 @@ Welcome to the mongrail wiki!
 
 ## Linux
 
-Download the tar.gz file and unzip the archive. A folder will be created in your current directory containing the program executable files `run_mongrail.sh`, `mongrail`, `gendiplo`, example data files (in subfolder examples) and this manual (in subfolder docs).
+Download the file [mongrail.linux.1.0.2.tar.gz](https://github.com/mongrail/mongrail/releases/download/v1.0.1/mongrail.linux.1.0.2.tar.gz) and unzip the archive. A folder will be created in your current directory containing the program executable files `run_mongrail.sh`, `mongrail`, `gendiplo` and example data files (in subfolder examples).
 
 ## Compiling the program
 
-You do not need to compile the program if you were able to follow the steps above. The source code of the program is found in the [current release](https://github.com/mongrail/mongrail/archive/refs/tags/v1.0.1.tar.gz). The pkg-config and glib-2.0 libraries must be installed prior to compiling. The program requires bcftools to be installed.
+You do not need to compile the program if you were able to follow the steps above. The source code of the program (written in C) is found in the [current release](https://github.com/mongrail/mongrail/archive/refs/tags/v1.0.2.tar.gz). The pkg-config and glib-2.0 libraries must be installed prior to compiling. You'll need a C compiler installed. The program requires bcftools and tabix to be installed.
 
 ```
 tar -xvzf *.tar.gz
