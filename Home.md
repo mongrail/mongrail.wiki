@@ -4,7 +4,7 @@ Welcome to the mongrail wiki!
 
 ## Linux
 
-Download the file [mongrail.linux.1.0.2.tar.gz](https://github.com/mongrail/mongrail/releases/download/v1.0.1/mongrail.linux.1.0.2.tar.gz) and unzip the archive. A folder will be created in your current directory containing the program executable files `run_mongrail.sh`, `mongrail`, `gendiplo` and example data files (in subfolder examples).
+Download the file [mongrail.linux.1.0.2.tar.gz](https://github.com/mongrail/mongrail/releases/download/v1.0.2/mongrail.linux.1.0.2.tar.gz) and unzip the archive. A folder will be created in your current directory containing the program executable files `run_mongrail.sh`, `mongrail`, `gendiplo` and example data files (in subfolder examples).
 
 ## Compiling the program
 
